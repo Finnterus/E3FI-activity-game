@@ -1,48 +1,14 @@
-body {
-    margin: 0;
-    height: 100vh;
-    background-color: #4AD65E;
-    background-image: url("images/background.png");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-}
-
-.screen {
-    position: relative;
-    width: min(100vw, 177.78vh);
-    aspect-ratio: 16 / 9;
-    container-type: inline-size;
-    overflow: hidden;
+#title,
+.button,
+.card,
+.icon {
+    position: absolute;
 }
 
 #title {
-    position: absolute;
     left: 12.8cqw;
     top: -7.45cqw;
     width: 71.25cqw;
-}
-
-.button {
-    position: absolute;
-    padding: 0;
-    background-color: #F9D13E;
-    border: 0.25cqw solid #10261A;
-    border-radius: 0.45cqw;
-    box-shadow: 0.6cqw 0.6cqw #10261A;
-    color: #10261A;
-    font-family: "Bookman Old Style", serif;
-    font-size: 2.92cqw;
-    font-weight: bold;
-    cursor: pointer;
-    transition: scale 0.2s;
-}
-
-.button:hover {
-    scale: 1.1;
 }
 
 #start-button {
@@ -78,18 +44,9 @@ body {
 }
 
 .card {
-    position: absolute;
     width: 18cqw;
     height: 13.13cqw;
-    background-color: #F9D13E;
-    border: 0.25cqw solid #10261A;
-    border-radius: 1.2cqw;
-    box-shadow: 0.6cqw 0.6cqw #10261A;
-    color: #10261A;
-    font-family: "Bookman Old Style", serif;
     font-size: 7.5cqw;
-    font-weight: bold;
-    text-align: center;
     line-height: 13.13cqw;
 }
 
@@ -109,10 +66,6 @@ body {
     left: 7.83cqw;
     top: 35.5cqw;
     transform: rotate(-10.5deg);
-}
-
-.icon {
-    position: absolute;
 }
 
 #speech-bubble {

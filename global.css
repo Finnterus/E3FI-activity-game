@@ -1,0 +1,55 @@
+:root {
+    --green: #4AD65E;
+    --yellow: #F9D13E;
+    --dark: #10261A;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: var(--green);
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.screen {
+    position: relative;
+    width: min(100vw, 177.78vh);
+    aspect-ratio: 16 / 9;
+    container-type: inline-size;
+    overflow: hidden;
+}
+
+.button {
+    padding: 0;
+    background-color: var(--yellow);
+    border: 0.25cqw solid var(--dark);
+    border-radius: 0.45cqw;
+    box-shadow: 0.6cqw 0.6cqw var(--dark);
+    color: var(--dark);
+    font-family: "Bookman Old Style", serif;
+    font-size: 2.92cqw;
+    font-weight: bold;
+    cursor: pointer;
+    transition: scale 0.2s;
+}
+
+.button:hover {
+    scale: 1.1;
+}
+
+.card {
+    background-color: var(--yellow);
+    border: 0.25cqw solid var(--dark);
+    border-radius: 1.2cqw;
+    box-shadow: 0.6cqw 0.6cqw var(--dark);
+    color: var(--dark);
+    font-family: "Bookman Old Style", serif;
+    font-weight: bold;
+    text-align: center;
+}
