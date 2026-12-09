@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #4AD65E;
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.screen {
+    position: relative;
+    width: min(100vw, 177.78vh);
+    aspect-ratio: 16 / 9;
+    container-type: inline-size;
+    overflow: hidden;
+}
+
+#title {
+    position: absolute;
+    left: 12.8cqw;
+    top: -7.45cqw;
+    width: 71.25cqw;
+}
+
+.button {
+    position: absolute;
+    padding: 0;
+    background-color: #F9D13E;
+    border: 0.25cqw solid #10261A;
+    border-radius: 0.45cqw;
+    box-shadow: 0.6cqw 0.6cqw #10261A;
+    color: #10261A;
+    font-family: "Bookman Old Style", serif;
+    font-size: 2.92cqw;
+    font-weight: bold;
+    cursor: pointer;
+    transition: scale 0.2s;
+}
+
+.button:hover {
+    scale: 1.1;
+}
+
+#start-button {
+    left: 36.83cqw;
+    top: 14.79cqw;
+    width: 23.84cqw;
+    height: 4.85cqw;
+    transform: rotate(2deg);
+}
+
+#free-button {
+    left: 38.62cqw;
+    top: 21.7cqw;
+    width: 20.08cqw;
+    height: 5.09cqw;
+    transform: rotate(-2.6deg);
+}
+
+#rules-button {
+    left: 41.73cqw;
+    top: 28.73cqw;
+    width: 13.37cqw;
+    height: 4.52cqw;
+}
+
+#credits-button {
+    left: 41.73cqw;
+    top: 51.61cqw;
+    width: 13.37cqw;
+    height: 3.34cqw;
+    font-size: 2.08cqw;
+    transform: rotate(-2.5deg);
+}
+
+.card {
+    position: absolute;
+    width: 18cqw;
+    height: 13.13cqw;
+    background-color: #F9D13E;
+    border: 0.25cqw solid #10261A;
+    border-radius: 1.2cqw;
+    box-shadow: 0.6cqw 0.6cqw #10261A;
+    color: #10261A;
+    font-family: "Bookman Old Style", serif;
+    font-size: 7.5cqw;
+    font-weight: bold;
+    text-align: center;
+    line-height: 13.13cqw;
+}
+
+#card-5 {
+    left: 74.88cqw;
+    top: 36.56cqw;
+    transform: rotate(-3deg);
+}
+
+#card-4 {
+    left: 10.5cqw;
+    top: 14.99cqw;
+    transform: rotate(10.6deg);
+}
+
+#card-3 {
+    left: 7.83cqw;
+    top: 35.5cqw;
+    transform: rotate(-10.5deg);
+}
+
+.icon {
+    position: absolute;
+}
+
+#speech-bubble {
+    left: 31.65cqw;
+    top: 39.07cqw;
+    width: 10.22cqw;
+    transform: rotate(4.1deg);
+}
+
+#pencil {
+    left: 85.32cqw;
+    top: 4.9cqw;
+    width: 9.52cqw;
+    transform: rotate(7.1deg);
+}
+
+#pantomime {
+    left: 58cqw;
+    top: 38cqw;
+    width: 10cqw;
+    transform: rotate(-6deg);
+}
