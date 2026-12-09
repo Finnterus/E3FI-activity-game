@@ -1,93 +1,87 @@
-body {
-    margin: 0;
-    background-color: #4AD65E;
-    color: #10261A;
+#player-name,
+#field,
+#choose,
+.card {
+    position: absolute;
 }
 
-/* Das gelbe Schild oben links */
 #player-name {
-    position: absolute;
-    left: 42px;
-    top: 7px;
-    padding: 6px 12px;
-    background-color: #F9D13E;
-    border: 3px solid #10261A;
-    border-radius: 5px;
-    box-shadow: 7px 7px #10261A;
+    left: 3.5cqw;
+    top: 0.6cqw;
+    padding: 0.5cqw 1cqw;
+    background-color: var(--yellow);
+    border: 0.25cqw solid var(--dark);
+    border-radius: 0.45cqw;
+    box-shadow: 0.6cqw 0.6cqw var(--dark);
+    color: var(--dark);
     font-family: "Bookman Old Style", serif;
-    font-size: 30px;
+    font-size: 2.5cqw;
     font-weight: bold;
     transform: rotate(2deg);
 }
 
-/* Der große weiße Kasten (das Spielfeld) */
 #field {
-    position: absolute;
-    left: 45px;
-    top: 84px;
-    width: 810px;
-    height: 538px;
+    left: 3.75cqw;
+    top: 7cqw;
+    width: 67.5cqw;
+    height: 44.8cqw;
     background-color: #F2FAF0;
-    border: 3px solid #10261A;
-    border-radius: 14px;
-    box-shadow: 7px 7px #10261A;
-    text-align: center;
+    border: 0.25cqw solid var(--dark);
+    border-radius: 1.2cqw;
+    box-shadow: 0.6cqw 0.6cqw var(--dark);
     color: #6B8A72;
+    text-align: center;
 }
 
 #field-title {
-    margin-top: 228px;
-    margin-bottom: 0;
+    margin: 19cqw 0 0 0;
     font-family: "Bookman Old Style", serif;
-    font-size: 36px;
+    font-size: 3cqw;
     font-weight: bold;
 }
 
 #field-text {
     margin: 0;
     font-family: Arial, sans-serif;
-    font-size: 19px;
+    font-size: 1.6cqw;
 }
 
 #choose {
-    position: absolute;
-    left: 904px;
-    top: 54px;
+    left: 75.3cqw;
+    top: 4.5cqw;
     margin: 0;
+    color: var(--dark);
     font-family: Arial, sans-serif;
-    font-size: 17px;
+    font-size: 1.4cqw;
     font-weight: bold;
 }
 
-/* Alle drei Karten sehen gleich aus */
 .card {
-    position: absolute;
-    left: 914px;
-    width: 216px;
-    height: 158px;
-    background-color: #F9D13E;
-    border: 3px solid #10261A;
-    border-radius: 14px;
-    box-shadow: 7px 7px #10261A;
-    font-family: "Bookman Old Style", serif;
-    font-size: 90px;
-    font-weight: bold;
-    text-align: center;
-    line-height: 158px;
+    left: 76.2cqw;
+    width: 18cqw;
+    height: 13.13cqw;
+    font-size: 7.5cqw;
+    line-height: 13.13cqw;
+    transition: scale 0.2s, transform 0.2s;
 }
 
-/* Jede Karte hat ihre eigene Höhe und ist etwas schräg */
 #card-5 {
-    top: 88px;
+    top: 7.3cqw;
     transform: rotate(-2deg);
 }
 
 #card-4 {
-    top: 272px;
+    top: 22.7cqw;
     transform: rotate(2deg);
 }
 
 #card-3 {
-    top: 458px;
+    top: 38.2cqw;
     transform: rotate(-1deg);
+}
+
+#card-5:hover,
+#card-4:hover,
+#card-3:hover {
+    transform: rotate(0deg);
 }
