@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background-color: #4AD65E;
+    color: #10261A;
+}
+
+/* Das gelbe Schild oben links */
+#player-name {
+    position: absolute;
+    left: 42px;
+    top: 7px;
+    padding: 6px 12px;
+    background-color: #F9D13E;
+    border: 3px solid #10261A;
+    border-radius: 5px;
+    box-shadow: 7px 7px #10261A;
+    font-family: "Bookman Old Style", serif;
+    font-size: 30px;
+    font-weight: bold;
+    transform: rotate(2deg);
+}
+
+/* Der große weiße Kasten (das Spielfeld) */
+#field {
+    position: absolute;
+    left: 45px;
+    top: 84px;
+    width: 810px;
+    height: 538px;
+    background-color: #F2FAF0;
+    border: 3px solid #10261A;
+    border-radius: 14px;
+    box-shadow: 7px 7px #10261A;
+    text-align: center;
+    color: #6B8A72;
+}
+
+#field-title {
+    margin-top: 228px;
+    margin-bottom: 0;
+    font-family: "Bookman Old Style", serif;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+#field-text {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+}
+
+#choose {
+    position: absolute;
+    left: 904px;
+    top: 54px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Alle drei Karten sehen gleich aus */
+.card {
+    position: absolute;
+    left: 914px;
+    width: 216px;
+    height: 158px;
+    background-color: #F9D13E;
+    border: 3px solid #10261A;
+    border-radius: 14px;
+    box-shadow: 7px 7px #10261A;
+    font-family: "Bookman Old Style", serif;
+    font-size: 90px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 158px;
+}
+
+/* Jede Karte hat ihre eigene Höhe und ist etwas schräg */
+#card-5 {
+    top: 88px;
+    transform: rotate(-2deg);
+}
+
+#card-4 {
+    top: 272px;
+    transform: rotate(2deg);
+}
+
+#card-3 {
+    top: 458px;
+    transform: rotate(-1deg);
+}
