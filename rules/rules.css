@@ -1,0 +1,32 @@
+#rules-card {
+    left: 8cqw;
+    top: 2.5cqw;
+    width: 84cqw;
+    height: 49cqw;
+}
+
+.columns {
+    display: flex;
+    gap: 4cqw;
+    text-align: left;
+}
+
+.column {
+    flex: 1;
+}
+
+.column ol {
+    margin: 0;
+    padding-left: 2cqw;
+}
+
+.mode {
+    display: flex;
+    align-items: center;
+    gap: 1cqw;
+}
+
+.mode img {
+    width: 4cqw;
+}
+

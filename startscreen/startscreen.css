@@ -89,35 +89,17 @@
     transform: rotate(-6deg);
 }
 
-#rules-card {
-    left: 8cqw;
-    top: 2.5cqw;
-    width: 84cqw;
-    height: 49cqw;
+#credits-card {
+    left: 30cqw;
+    top: 5cqw;
+    width: 40cqw;
+    height: 42cqw;
 }
 
-.columns {
-    display: flex;
-    gap: 4cqw;
-    text-align: left;
+#credits-card p {
+    margin-bottom: 1.5cqw;
 }
 
-.column {
-    flex: 1;
+#thanks {
+    font-size: 2.1cqw;
 }
-
-.column ol {
-    margin: 0;
-    padding-left: 2cqw;
-}
-
-.mode {
-    display: flex;
-    align-items: center;
-    gap: 1cqw;
-}
-
-.mode img {
-    width: 4cqw;
-}
-

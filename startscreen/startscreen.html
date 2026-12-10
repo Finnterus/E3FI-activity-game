@@ -12,7 +12,7 @@
 
         <button class="button" id="start-button" onclick="location.href='../gamefield/gamefield.html'">Spiel starten</button>
         <button class="button" id="free-button">Freies Spiel</button>
-        <button class="button" id="rules-button" onclick="openPopup('rules-popup')">Regeln</button>
+        <button class="button" id="rules-button" onclick="location.href='../rules/rules.html'">Regeln</button>
         <button class="button" id="credits-button" onclick="openPopup('credits-popup')">Credits &lt;3</button>
 
         <div class="card number-card" id="card-5">5</div>
@@ -22,53 +22,8 @@
         <img class="icon" id="speech-bubble" src="../images/speech-bubble.png" alt="">
         <img class="icon" id="pencil" src="../images/pencil.png" alt="">
         <img class="icon" id="pantomime" src="../images/pantomime.png" alt="">
-    </div>
 
-    <div class="popup" id="rules-popup">
-        <div class="screen">
-            <div class="card popup-card" id="rules-card">
-                <h2>Regeln</h2>
-
-                <div class="columns">
-                    <div class="column">
-                        <h3>So wird gespielt</h3>
-                        <ol>
-                            <li>Bildet mindestens zwei Teams mit je mindestens zwei Spielern. Alle Figuren starten auf dem Startfeld.</li>
-                            <li>Ein Spieler des Teams, das dran ist, wählt eine Karte mit 3, 4 oder 5 Punkten. Mehr Punkte bedeuten einen schwereren Begriff.</li>
-                            <li>Das Symbol auf dem Feld der Figur zeigt, wie der Begriff dargestellt wird.</li>
-                            <li>Die Sanduhr läuft eine Minute. Nur das eigene Team darf raten.</li>
-                            <li>Wird der Begriff erraten, rückt die Figur so viele Felder vor, wie die Karte Punkte hat. Sonst bleibt sie stehen.</li>
-                            <li>Dann ist das nächste Team dran. Im Team wird jedes Mal ein anderer Spieler zum Darsteller.</li>
-                        </ol>
-                    </div>
-
-                    <div class="column">
-                        <h3>Darstellen</h3>
-                        <div class="mode">
-                            <img src="../images/speech-bubble.png" alt="">
-                            <p><b>Erklären:</b> Beschreibe den Begriff mit Worten. Das Wort selbst, Teile davon und Übersetzungen sind verboten.</p>
-                        </div>
-                        <div class="mode">
-                            <img src="../images/pencil.png" alt="">
-                            <p><b>Zeichnen:</b> Zeichne den Begriff. Buchstaben, Zahlen und Sprechen sind verboten.</p>
-                        </div>
-                        <div class="mode">
-                            <img src="../images/pantomime.png" alt="">
-                            <p><b>Pantomime:</b> Zeige den Begriff nur mit Bewegungen. Sprechen und Geräusche sind verboten.</p>
-                        </div>
-                        <p>Wer eine Regel bricht, beendet den Zug sofort.</p>
-                        <p><b>Alle spielen mit:</b> Auf diesen Feldern stellt ein Spieler aus jedem Team denselben Begriff dar. Das Team, das zuerst richtig rät, rückt vor.</p>
-                        <p><b>Gewonnen</b> hat das Team, das zuerst das Zielfeld erreicht.</p>
-                    </div>
-                </div>
-
-                <button class="button close-button" onclick="closePopup('rules-popup')">Schließen</button>
-            </div>
-        </div>
-    </div>
-
-    <div class="popup" id="credits-popup">
-        <div class="screen">
+        <div class="popup" id="credits-popup">
             <div class="card popup-card" id="credits-card">
                 <h2>Credits</h2>
 

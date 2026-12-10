@@ -1,5 +1,5 @@
 function openPopup(id) {
-    document.getElementById(id).style.display = "flex";
+    document.getElementById(id).style.display = "block";
 }
 
 function closePopup(id) {
@@ -7,7 +7,7 @@ function closePopup(id) {
 }
 
 document.addEventListener("keydown", function (event) {
-    if (event.ctrlKey && event.key === "a") {
+    if (event.ctrlKey && event.key === "a" && document.getElementById("credits-popup")) {
         event.preventDefault();
         openPopup("credits-popup");
     }

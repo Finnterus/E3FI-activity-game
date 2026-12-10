@@ -55,18 +55,6 @@ body {
     text-align: center;
 }
 
-.popup {
-    display: none;
-    position: fixed;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(16, 38, 26, 0.6);
-}
-
 .popup-card {
     position: absolute;
     box-sizing: border-box;
@@ -91,21 +79,6 @@ body {
     font-weight: normal;
 }
 
-#credits-card {
-    left: 30cqw;
-    top: 5cqw;
-    width: 40cqw;
-    height: 42cqw;
-}
-
-#credits-card p {
-    margin-bottom: 1.5cqw;
-}
-
-#thanks {
-    font-size: 2.1cqw;
-}
-
 .close-button {
     position: absolute;
     left: 50%;
@@ -114,4 +87,15 @@ body {
     height: 4cqw;
     margin-left: -7cqw;
     font-size: 2cqw;
+}
+
+.popup {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 10;
 }
