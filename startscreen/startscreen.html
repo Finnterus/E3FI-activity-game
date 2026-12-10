@@ -10,7 +10,7 @@
     <div class="screen">
         <img id="title" src="../images/title.png" alt="Activity">
 
-        <button class="button" id="start-button" onclick="location.href='../gamefield/gamefield.html'">Spiel starten</button>
+        <button class="button" id="start-button" onclick="openPopup('teams-popup')">Spiel starten</button>
         <button class="button" id="free-button">Freies Spiel</button>
         <button class="button" id="rules-button" onclick="location.href='../rules/rules.html'">Regeln</button>
         <button class="button" id="credits-button" onclick="openPopup('credits-popup')">Credits &lt;3</button>
@@ -23,22 +23,8 @@
         <img class="icon" id="pencil" src="../images/pencil.png" alt="">
         <img class="icon" id="pantomime" src="../images/pantomime.png" alt="">
 
-        <div class="popup" id="credits-popup">
-            <div class="card popup-card" id="credits-card">
-                <h2>Credits</h2>
-
-                <p>Ein Schulprojekt der Klasse E3FI</p>
-                <h3>Team</h3>
-                <p>Name 1<br>Name 2<br>Name 3</p>
-                <h3>Idee</h3>
-                <p>Nach dem Brettspiel „Activity“ von Piatnik</p>
-                <h3>Gemacht mit</h3>
-                <p>HTML, CSS und JavaScript</p>
-                <p id="thanks">Danke fürs Spielen &lt;3</p>
-
-                <button class="button close-button" onclick="closePopup('credits-popup')">Schließen</button>
-            </div>
-        </div>
+        <iframe class="popup" id="credits-popup" src="../credits/credits.html"></iframe>
+        <iframe class="popup" id="teams-popup" src="../teams/teams.html"></iframe>
     </div>
 
     <script src="../global.js"></script>
