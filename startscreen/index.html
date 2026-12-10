@@ -10,7 +10,7 @@
     <div class="screen">
         <img id="title" src="../images/title.png" alt="Activity">
 
-        <button class="button" id="start-button" onclick="location.href='/gamefield/index.html'">Spiel starten</button>
+        <button class="button" id="start-button" onclick="location.href='../gamefield/index.html'">Spiel starten</button>
         <button class="button" id="free-button">Freies Spiel</button>
         <button class="button" id="rules-button" onclick="openPopup('rules-popup')">Regeln</button>
         <button class="button" id="credits-button" onclick="openPopup('credits-popup')">Credits &lt;3</button>
@@ -22,8 +22,10 @@
         <img class="icon" id="speech-bubble" src="../images/speech-bubble.png" alt="">
         <img class="icon" id="pencil" src="../images/pencil.png" alt="">
         <img class="icon" id="pantomime" src="../images/pantomime.png" alt="">
+    </div>
 
-        <div class="popup" id="rules-popup">
+    <div class="popup" id="rules-popup">
+        <div class="screen">
             <div class="card popup-card" id="rules-card">
                 <h2>Regeln</h2>
 
@@ -63,8 +65,10 @@
                 <button class="button close-button" onclick="closePopup('rules-popup')">Schließen</button>
             </div>
         </div>
+    </div>
 
-        <div class="popup" id="credits-popup">
+    <div class="popup" id="credits-popup">
+        <div class="screen">
             <div class="card popup-card" id="credits-card">
                 <h2>Credits</h2>
 
