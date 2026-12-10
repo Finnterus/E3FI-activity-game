@@ -57,4 +57,9 @@ Use `scale` for the hover animation, not `transform: scale()`, because `transfor
 
 Everything inside `.screen` is sized with the unit `cqw`. `1cqw` is 1% of the width of `.screen`, so the page scales like a PowerPoint slide.
 
+How things are placed depends on the page:
+
+- Pages with a clear layout in rows and columns (like `gamefield`) use `display: grid` and `display: flex` to place things. No `position: absolute`, `left` or `top` there, and no `cqw`: sizes of boxes are in `%`, text, borders and shadows in `px`.
+- Pages where things lie scattered or overlap (like `startscreen`) use `position: absolute` with `left` and `top` in `cqw`.
+
 To copy a position from a `.pptx` mockup: the slide is 12192000 units wide, so divide a value from the slide XML by 121920 to get `cqw`. Font sizes: `pt / 9.6 = cqw` (for example 28pt is 2.92cqw). Rotations in the XML are in 1/60000 degree.

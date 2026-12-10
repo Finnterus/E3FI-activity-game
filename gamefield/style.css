@@ -1,0 +1,89 @@
+.screen {
+    display: grid;
+    box-sizing: border-box;
+    padding: 0 4%;
+    grid-template-columns: 15fr 4fr;
+    grid-template-rows: 12.5% 79.5%;
+    column-gap: 6%;
+}
+
+#player-name {
+    justify-self: start;
+    align-self: start;
+    margin-top: 8px;
+    padding: 6px 14px;
+    background-color: var(--yellow);
+    border: 3px solid var(--dark);
+    border-radius: 6px;
+    box-shadow: 8px 8px var(--dark);
+    color: var(--dark);
+    font-family: "Bookman Old Style", serif;
+    font-size: 34px;
+    font-weight: bold;
+    transform: rotate(2deg);
+}
+
+#choose {
+    align-self: end;
+    margin: 0 0 12px 0;
+    color: var(--dark);
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#field {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #F2FAF0;
+    border: 3px solid var(--dark);
+    border-radius: 16px;
+    box-shadow: 8px 8px var(--dark);
+    color: #6B8A72;
+    text-align: center;
+}
+
+#field-title {
+    margin: 0;
+    font-family: "Bookman Old Style", serif;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+#field-text {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+
+#cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card {
+    width: 100%;
+    height: 29%;
+    font-size: 100px;
+    transition: scale 0.2s, transform 0.2s;
+}
+
+#card-5 {
+    transform: rotate(-2deg);
+}
+
+#card-4 {
+    transform: rotate(2deg);
+}
+
+#card-3 {
+    transform: rotate(-1deg);
+}
+
+#card-5:hover,
+#card-4:hover,
+#card-3:hover {
+    transform: rotate(0deg);
+}
