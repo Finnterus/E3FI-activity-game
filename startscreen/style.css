@@ -43,7 +43,7 @@
     transform: rotate(-2.5deg);
 }
 
-.card {
+.number-card {
     width: 18cqw;
     height: 13.13cqw;
     font-size: 7.5cqw;
@@ -87,4 +87,94 @@
     top: 38cqw;
     width: 10cqw;
     transform: rotate(-6deg);
+}
+
+.popup {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(16, 38, 26, 0.6);
+}
+
+.popup-card {
+    position: absolute;
+    box-sizing: border-box;
+    padding: 1.5cqw 3cqw;
+    transform: rotate(-1deg);
+}
+
+.popup-card h2 {
+    margin: 0 0 1cqw 0;
+    font-size: 4cqw;
+}
+
+.popup-card h3 {
+    margin: 0 0 0.6cqw 0;
+    font-size: 2.1cqw;
+}
+
+.popup-card p,
+.popup-card li {
+    margin: 0 0 0.6cqw 0;
+    font-size: 1.55cqw;
+    font-weight: normal;
+}
+
+#rules-card {
+    left: 8cqw;
+    top: 2.5cqw;
+    width: 84cqw;
+    height: 49cqw;
+}
+
+.columns {
+    display: flex;
+    gap: 4cqw;
+    text-align: left;
+}
+
+.column {
+    flex: 1;
+}
+
+.column ol {
+    margin: 0;
+    padding-left: 2cqw;
+}
+
+.mode {
+    display: flex;
+    align-items: center;
+    gap: 1cqw;
+}
+
+.mode img {
+    width: 4cqw;
+}
+
+#credits-card {
+    left: 30cqw;
+    top: 5cqw;
+    width: 40cqw;
+    height: 42cqw;
+}
+
+#credits-card p {
+    margin-bottom: 1.5cqw;
+}
+
+#thanks {
+    font-size: 2.1cqw;
+}
+
+.close-button {
+    left: 50%;
+    bottom: -2cqw;
+    width: 14cqw;
+    height: 4cqw;
+    margin-left: -7cqw;
+    font-size: 2cqw;
 }
